@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Ankieta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Ankieta o stronie</h1></header>
+    <nav>
+        <a href="index.html">O Unity</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="tabela.html">Porównanie</a>
+        <a href="osobie.html">O projekcie</a>
+        <a href="ankieta.html">Ankieta</a>
+    </nav>
+    <main>
+        <h2>Podziel się swoją opinią</h2>
+        <form>
+            <label for="name">Imię:</label>
+            <input type="text" id="name" name="name" placeholder="Twoje imię...">
+
+            <label for="rating">Jak oceniasz Unity?</label>
+            <select id="rating" name="rating">
+                <option value="5">Rewelacja</option>
+                <option value="3">Może być</option>
+                <option value="1">Trudne</option>
+            </select>
+
+            <label for="message">Twoja opinia o stronie:</label>
+            <textarea id="message" rows="4"></textarea>
+
+            <button type="submit">Wyślij opinię</button>
+        </form>
+    </main>
+    <footer>&copy; 2024 Projekt Unity</footer>
+</body>
+</html>
